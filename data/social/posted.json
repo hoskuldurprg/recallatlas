@@ -1,9 +1,5 @@
 {
  "bluesky": {
-  "app:2026-10-31": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mz6ckotqw72i"
-  },
   "app:2026-11-01": {
    "at": "2026-11-01T13:28+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzaw3qmdhx26"
@@ -200,17 +196,9 @@
    "at": "2026-11-01T13:28+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzaw3lq5gh26"
   },
-  "recall:ca-82883": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mz7aynanlj24"
-  },
   "recall:ca-82889": {
    "at": "2026-11-08T13:29+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzsjfbfc4b2o"
-  },
-  "recall:ca-82892": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mz7ayizodh26"
   },
   "recall:ca-82894": {
    "at": "2026-11-08T13:29+00:00",
@@ -420,6 +408,10 @@
    "at": "2026-11-29T20:36+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3i2z4rzvk2r"
   },
+  "recall:eu-SR/03510/26": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5y6vdcc2u"
+  },
   "recall:fda-H-0172-2027": {
    "at": "2026-11-03T14:18+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzfzsspynh26"
@@ -460,6 +452,10 @@
    "at": "2026-11-17T08:00+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2il6h5bmy2h"
   },
+  "recall:fda-Z-0313-2027": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5yb3d5q2i"
+  },
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2il6eydta2b"
@@ -471,6 +467,10 @@
   "recall:mbie-hunting-and-fishing-youth-towelling-poncho-sold-at-hunting-and-fishing": {
    "at": "2026-11-18T07:34+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2l27dtw2u2t"
+  },
+  "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5y4slbh2w"
   },
   "recall:mbie-traffic-team-toys-sold-at-various-variety-and-dollar-stores": {
    "at": "2026-11-02T06:07+00:00",
@@ -752,22 +752,6 @@
    "at": "2026-11-05T06:51+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzkbqrdtmh22"
   },
-  "recall:rasff-2026.9639": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mz7ayl43bd2i"
-  },
-  "recall:rasff-2026.9642": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mz6ckmonm325"
-  },
-  "recall:rasff-2026.9657": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mz6ckkihah2u"
-  },
-  "recall:rasff-2026.9667": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mz6cki5lfp2i"
-  },
   "recall:rasff-2026.9682": {
    "at": "2026-11-01T13:28+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzaw3jmkcv27"
@@ -839,13 +823,13 @@
   "weekly:2026-w47": {
    "at": "2026-11-24T08:05+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n326qrpwlw2n"
+  },
+  "weekly:2026-w48": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5yd7fzu2b"
   }
  },
  "facebook": {
-  "app:2026-10-31": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122118152757488772"
-  },
   "app:2026-11-01": {
    "at": "2026-11-01T13:28+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122118398541488772"
@@ -1042,17 +1026,9 @@
    "at": "2026-11-01T13:28+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122118398421488772"
   },
-  "recall:ca-82883": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122118255381488772"
-  },
   "recall:ca-82889": {
    "at": "2026-11-08T13:29+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120044251488772"
-  },
-  "recall:ca-82892": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122118255333488772"
   },
   "recall:ca-82894": {
    "at": "2026-11-08T13:29+00:00",
@@ -1262,6 +1238,10 @@
    "at": "2026-11-29T20:36+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122124788787488772"
   },
+  "recall:eu-SR/03510/26": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122125004397488772"
+  },
   "recall:fda-H-0172-2027": {
    "at": "2026-11-03T14:18+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122118860907488772"
@@ -1302,6 +1282,10 @@
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122085181488772"
   },
+  "recall:fda-Z-0313-2027": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122125004439488772"
+  },
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122085085488772"
@@ -1313,6 +1297,10 @@
   "recall:mbie-hunting-and-fishing-youth-towelling-poncho-sold-at-hunting-and-fishing": {
    "at": "2026-11-18T07:34+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122284879488772"
+  },
+  "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122125004385488772"
   },
   "recall:mbie-traffic-team-toys-sold-at-various-variety-and-dollar-stores": {
    "at": "2026-11-02T06:07+00:00",
@@ -1594,22 +1582,6 @@
    "at": "2026-11-05T06:51+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122119265829488772"
   },
-  "recall:rasff-2026.9639": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122118255351488772"
-  },
-  "recall:rasff-2026.9642": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122118152667488772"
-  },
-  "recall:rasff-2026.9657": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122118152607488772"
-  },
-  "recall:rasff-2026.9667": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122118152583488772"
-  },
   "recall:rasff-2026.9682": {
    "at": "2026-11-01T13:28+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122118398397488772"
@@ -1685,13 +1657,13 @@
   "weekly:2026-w47": {
    "at": "2026-11-24T08:05+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122123600241488772"
+  },
+  "weekly:2026-w48": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122125004529488772"
   }
  },
  "instagram": {
-  "app:2026-10-31": {
-   "at": "2026-10-31T12:34+00:00",
-   "dry_run": true
-  },
   "app:2026-11-01": {
    "at": "2026-11-01T13:28+00:00",
    "dry_run": true
@@ -1888,16 +1860,8 @@
    "at": "2026-11-01T13:28+00:00",
    "dry_run": true
   },
-  "recall:ca-82883": {
-   "at": "2026-10-31T21:38+00:00",
-   "dry_run": true
-  },
   "recall:ca-82889": {
    "at": "2026-11-08T13:29+00:00",
-   "dry_run": true
-  },
-  "recall:ca-82892": {
-   "at": "2026-10-31T21:38+00:00",
    "dry_run": true
   },
   "recall:ca-82894": {
@@ -2108,6 +2072,10 @@
    "at": "2026-11-29T20:36+00:00",
    "dry_run": true
   },
+  "recall:eu-SR/03510/26": {
+   "at": "2026-12-01T02:07+00:00",
+   "dry_run": true
+  },
   "recall:fda-H-0172-2027": {
    "at": "2026-11-03T14:18+00:00",
    "dry_run": true
@@ -2148,6 +2116,10 @@
    "at": "2026-11-17T08:00+00:00",
    "dry_run": true
   },
+  "recall:fda-Z-0313-2027": {
+   "at": "2026-12-01T02:07+00:00",
+   "dry_run": true
+  },
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
    "dry_run": true
@@ -2158,6 +2130,10 @@
   },
   "recall:mbie-hunting-and-fishing-youth-towelling-poncho-sold-at-hunting-and-fishing": {
    "at": "2026-11-18T07:34+00:00",
+   "dry_run": true
+  },
+  "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
+   "at": "2026-12-01T02:07+00:00",
    "dry_run": true
   },
   "recall:mbie-traffic-team-toys-sold-at-various-variety-and-dollar-stores": {
@@ -2440,22 +2416,6 @@
    "at": "2026-11-05T06:51+00:00",
    "dry_run": true
   },
-  "recall:rasff-2026.9639": {
-   "at": "2026-10-31T21:38+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9642": {
-   "at": "2026-10-31T12:34+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9657": {
-   "at": "2026-10-31T12:34+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9667": {
-   "at": "2026-10-31T12:34+00:00",
-   "dry_run": true
-  },
   "recall:rasff-2026.9682": {
    "at": "2026-11-01T13:28+00:00",
    "dry_run": true
@@ -2531,13 +2491,13 @@
   "weekly:2026-w47": {
    "at": "2026-11-24T08:05+00:00",
    "dry_run": true
+  },
+  "weekly:2026-w48": {
+   "at": "2026-12-01T02:07+00:00",
+   "dry_run": true
   }
  },
  "mastodon": {
-  "app:2026-10-31": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117535543321123729"
-  },
   "app:2026-11-01": {
    "at": "2026-11-01T13:28+00:00",
    "ref": "https://mastodon.social/@recallatlas/117541421364179163"
@@ -2734,17 +2694,9 @@
    "at": "2026-11-01T13:28+00:00",
    "ref": "https://mastodon.social/@recallatlas/117541421058600734"
   },
-  "recall:ca-82883": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117537684925112136"
-  },
   "recall:ca-82889": {
    "at": "2026-11-08T13:29+00:00",
    "ref": "https://mastodon.social/@recallatlas/117581059958194391"
-  },
-  "recall:ca-82892": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117537684578103064"
   },
   "recall:ca-82894": {
    "at": "2026-11-08T13:29+00:00",
@@ -2954,6 +2906,10 @@
    "at": "2026-11-29T20:36+00:00",
    "ref": "https://mastodon.social/@recallatlas/117701645280296884"
   },
+  "recall:eu-SR/03510/26": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117708609678595032"
+  },
   "recall:fda-H-0172-2027": {
    "at": "2026-11-03T14:18+00:00",
    "ref": "https://mastodon.social/@recallatlas/117552942206268447"
@@ -2994,6 +2950,10 @@
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://mastodon.social/@recallatlas/117630725096538606"
   },
+  "recall:fda-Z-0313-2027": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117708609835680657"
+  },
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://mastodon.social/@recallatlas/117630724932641538"
@@ -3005,6 +2965,10 @@
   "recall:mbie-hunting-and-fishing-youth-towelling-poncho-sold-at-hunting-and-fishing": {
    "at": "2026-11-18T07:34+00:00",
    "ref": "https://mastodon.social/@recallatlas/117636286232980449"
+  },
+  "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117708609519409530"
   },
   "recall:mbie-traffic-team-toys-sold-at-various-variety-and-dollar-stores": {
    "at": "2026-11-02T06:07+00:00",
@@ -3286,22 +3250,6 @@
    "at": "2026-11-05T06:51+00:00",
    "ref": "https://mastodon.social/@recallatlas/117562507736113093"
   },
-  "recall:rasff-2026.9639": {
-   "at": "2026-10-31T21:38+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117537684758113499"
-  },
-  "recall:rasff-2026.9642": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117535543163526839"
-  },
-  "recall:rasff-2026.9657": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117535542985508067"
-  },
-  "recall:rasff-2026.9667": {
-   "at": "2026-10-31T12:34+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117535542826506432"
-  },
   "recall:rasff-2026.9682": {
    "at": "2026-11-01T13:28+00:00",
    "ref": "https://mastodon.social/@recallatlas/117541420907694901"
@@ -3377,6 +3325,10 @@
   "weekly:2026-w47": {
    "at": "2026-11-24T08:05+00:00",
    "ref": "https://mastodon.social/@recallatlas/117670383148368818"
+  },
+  "weekly:2026-w48": {
+   "at": "2026-12-01T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117708609998187826"
   }
  },
  "x": {
@@ -3394,6 +3346,10 @@
   },
   "weekly:2026-w47": {
    "at": "2026-11-24T08:05+00:00",
+   "dry_run": true
+  },
+  "weekly:2026-w48": {
+   "at": "2026-12-01T02:07+00:00",
    "dry_run": true
   }
  }
