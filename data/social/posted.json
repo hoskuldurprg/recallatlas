@@ -1,9 +1,5 @@
 {
  "bluesky": {
-  "app:2026-11-08": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzsjfdjvgb2o"
-  },
   "app:2026-11-11": {
    "at": "2026-11-11T14:34+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n226guanqc2b"
@@ -88,6 +84,10 @@
    "at": "2026-12-06T20:36+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3zocnnb452u"
   },
+  "app:2026-12-08": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n46iapshjn2v"
+  },
   "recall:accc-08ddb81f-1ad4-4a51-bdd4-e8c52defaf6f": {
    "at": "2026-11-11T14:34+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n226gpxnqf2a"
@@ -95,10 +95,6 @@
   "recall:accc-0994204e-07b4-4e84-8694-4a4c8eee2d56": {
    "at": "2026-11-08T22:09+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mztghihv232s"
-  },
-  "recall:accc-362921e4-8133-4e7b-bd3e-d91162194420": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzrqltisll24"
   },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
    "at": "2026-11-18T07:34+00:00",
@@ -152,10 +148,6 @@
    "at": "2026-11-18T07:34+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2l27g4yvb2n"
   },
-  "recall:ca-77435": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzsjf4vlsp2g"
-  },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n42vbcrn3w26"
@@ -163,14 +155,6 @@
   "recall:ca-82795": {
    "at": "2026-11-08T22:09+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mztghe24v62u"
-  },
-  "recall:ca-82889": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzsjfbfc4b2o"
-  },
-  "recall:ca-82894": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzsjf7cucd2y"
   },
   "recall:ca-82929": {
    "at": "2026-11-15T18:56+00:00",
@@ -348,6 +332,10 @@
    "at": "2026-12-04T08:02+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3tdapdzec2f"
   },
+  "recall:eu-SR/03634/26": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n46ianndql2u"
+  },
   "recall:fda-H-0184-2027": {
    "at": "2026-11-10T09:11+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzx3w47nhw2c"
@@ -448,6 +436,10 @@
    "at": "2026-11-12T15:20+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n24rhmnomv2n"
   },
+  "recall:opss-2604-0052": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n46ialilqk22"
+  },
   "recall:opss-2609-0062": {
    "at": "2026-11-16T22:06+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2hjyltgfe2a"
@@ -535,6 +527,10 @@
   "recall:opss-2611-0161": {
    "at": "2026-11-27T21:22+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3d4oijvxz2t"
+  },
+  "recall:opss-2611-0182": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n46iajd6va2l"
   },
   "recall:opss-2611-0192": {
    "at": "2026-11-27T21:22+00:00",
@@ -696,14 +692,6 @@
    "at": "2026-11-18T20:38+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2mfz2whlw2f"
   },
-  "recall:rasff-2026.9832": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzrqlvtiww2i"
-  },
-  "recall:rasff-2026.9897": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzrqlrgjdy2q"
-  },
   "recall:rasff-2026.9973": {
    "at": "2026-11-15T06:34+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2dfgryqwz2d"
@@ -734,10 +722,6 @@
   }
  },
  "facebook": {
-  "app:2026-11-08": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122120044293488772"
-  },
   "app:2026-11-11": {
    "at": "2026-11-11T14:34+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120756787488772"
@@ -822,6 +806,10 @@
    "at": "2026-12-06T20:36+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122126159049488772"
   },
+  "app:2026-12-08": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126519313488772"
+  },
   "recall:accc-08ddb81f-1ad4-4a51-bdd4-e8c52defaf6f": {
    "at": "2026-11-11T14:34+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120756709488772"
@@ -829,10 +817,6 @@
   "recall:accc-0994204e-07b4-4e84-8694-4a4c8eee2d56": {
    "at": "2026-11-08T22:09+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120129787488772"
-  },
-  "recall:accc-362921e4-8133-4e7b-bd3e-d91162194420": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119965555488772"
   },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
    "at": "2026-11-18T07:34+00:00",
@@ -886,10 +870,6 @@
    "at": "2026-11-18T07:34+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122284897488772"
   },
-  "recall:ca-77435": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122120044185488772"
-  },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122126246379488772"
@@ -897,14 +877,6 @@
   "recall:ca-82795": {
    "at": "2026-11-08T22:09+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120129727488772"
-  },
-  "recall:ca-82889": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122120044251488772"
-  },
-  "recall:ca-82894": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122120044215488772"
   },
   "recall:ca-82929": {
    "at": "2026-11-15T18:56+00:00",
@@ -1082,6 +1054,10 @@
    "at": "2026-12-04T08:02+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122125641597488772"
   },
+  "recall:eu-SR/03634/26": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126519295488772"
+  },
   "recall:fda-H-0184-2027": {
    "at": "2026-11-10T09:11+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120467665488772"
@@ -1182,6 +1158,10 @@
    "at": "2026-11-12T15:20+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120994819488772"
   },
+  "recall:opss-2604-0052": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126519259488772"
+  },
   "recall:opss-2609-0062": {
    "at": "2026-11-16T22:06+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122001499488772"
@@ -1269,6 +1249,10 @@
   "recall:opss-2611-0161": {
    "at": "2026-11-27T21:22+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122124367941488772"
+  },
+  "recall:opss-2611-0182": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126519235488772"
   },
   "recall:opss-2611-0192": {
    "at": "2026-11-27T21:22+00:00",
@@ -1430,14 +1414,6 @@
    "at": "2026-11-18T20:38+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122403277488772"
   },
-  "recall:rasff-2026.9832": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119965597488772"
-  },
-  "recall:rasff-2026.9897": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119965501488772"
-  },
   "recall:rasff-2026.9973": {
    "at": "2026-11-15T06:34+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122121614493488772"
@@ -1472,10 +1448,6 @@
   }
  },
  "instagram": {
-  "app:2026-11-08": {
-   "at": "2026-11-08T13:29+00:00",
-   "dry_run": true
-  },
   "app:2026-11-11": {
    "at": "2026-11-11T14:34+00:00",
    "dry_run": true
@@ -1560,16 +1532,16 @@
    "at": "2026-12-06T20:36+00:00",
    "dry_run": true
   },
+  "app:2026-12-08": {
+   "at": "2026-12-08T18:31+00:00",
+   "dry_run": true
+  },
   "recall:accc-08ddb81f-1ad4-4a51-bdd4-e8c52defaf6f": {
    "at": "2026-11-11T14:34+00:00",
    "dry_run": true
   },
   "recall:accc-0994204e-07b4-4e84-8694-4a4c8eee2d56": {
    "at": "2026-11-08T22:09+00:00",
-   "dry_run": true
-  },
-  "recall:accc-362921e4-8133-4e7b-bd3e-d91162194420": {
-   "at": "2026-11-08T06:05+00:00",
    "dry_run": true
   },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
@@ -1624,24 +1596,12 @@
    "at": "2026-11-18T07:34+00:00",
    "dry_run": true
   },
-  "recall:ca-77435": {
-   "at": "2026-11-08T13:29+00:00",
-   "dry_run": true
-  },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
    "dry_run": true
   },
   "recall:ca-82795": {
    "at": "2026-11-08T22:09+00:00",
-   "dry_run": true
-  },
-  "recall:ca-82889": {
-   "at": "2026-11-08T13:29+00:00",
-   "dry_run": true
-  },
-  "recall:ca-82894": {
-   "at": "2026-11-08T13:29+00:00",
    "dry_run": true
   },
   "recall:ca-82929": {
@@ -1820,6 +1780,10 @@
    "at": "2026-12-04T08:02+00:00",
    "dry_run": true
   },
+  "recall:eu-SR/03634/26": {
+   "at": "2026-12-08T18:31+00:00",
+   "dry_run": true
+  },
   "recall:fda-H-0184-2027": {
    "at": "2026-11-10T09:11+00:00",
    "dry_run": true
@@ -1920,6 +1884,10 @@
    "at": "2026-11-12T15:20+00:00",
    "dry_run": true
   },
+  "recall:opss-2604-0052": {
+   "at": "2026-12-08T18:31+00:00",
+   "dry_run": true
+  },
   "recall:opss-2609-0062": {
    "at": "2026-11-16T22:06+00:00",
    "dry_run": true
@@ -2006,6 +1974,10 @@
   },
   "recall:opss-2611-0161": {
    "at": "2026-11-27T21:22+00:00",
+   "dry_run": true
+  },
+  "recall:opss-2611-0182": {
+   "at": "2026-12-08T18:31+00:00",
    "dry_run": true
   },
   "recall:opss-2611-0192": {
@@ -2168,14 +2140,6 @@
    "at": "2026-11-18T20:38+00:00",
    "dry_run": true
   },
-  "recall:rasff-2026.9832": {
-   "at": "2026-11-08T06:05+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9897": {
-   "at": "2026-11-08T06:05+00:00",
-   "dry_run": true
-  },
   "recall:rasff-2026.9973": {
    "at": "2026-11-15T06:34+00:00",
    "dry_run": true
@@ -2210,10 +2174,6 @@
   }
  },
  "mastodon": {
-  "app:2026-11-08": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117581060109953765"
-  },
   "app:2026-11-11": {
    "at": "2026-11-11T14:34+00:00",
    "ref": "https://mastodon.social/@recallatlas/117598303884731801"
@@ -2298,6 +2258,10 @@
    "at": "2026-12-06T20:36+00:00",
    "ref": "https://mastodon.social/@recallatlas/117741283822696414"
   },
+  "app:2026-12-08": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117752116610475829"
+  },
   "recall:accc-08ddb81f-1ad4-4a51-bdd4-e8c52defaf6f": {
    "at": "2026-11-11T14:34+00:00",
    "ref": "https://mastodon.social/@recallatlas/117598303500318168"
@@ -2305,10 +2269,6 @@
   "recall:accc-0994204e-07b4-4e84-8694-4a4c8eee2d56": {
    "at": "2026-11-08T22:09+00:00",
    "ref": "https://mastodon.social/@recallatlas/117583105398061531"
-  },
-  "recall:accc-362921e4-8133-4e7b-bd3e-d91162194420": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117579314989103385"
   },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
    "at": "2026-11-18T07:34+00:00",
@@ -2362,10 +2322,6 @@
    "at": "2026-11-18T07:34+00:00",
    "ref": "https://mastodon.social/@recallatlas/117636286396963879"
   },
-  "recall:ca-77435": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117581059620835562"
-  },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
    "ref": "https://mastodon.social/@recallatlas/117744025091615036"
@@ -2373,14 +2329,6 @@
   "recall:ca-82795": {
    "at": "2026-11-08T22:09+00:00",
    "ref": "https://mastodon.social/@recallatlas/117583105084299040"
-  },
-  "recall:ca-82889": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117581059958194391"
-  },
-  "recall:ca-82894": {
-   "at": "2026-11-08T13:29+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117581059789317603"
   },
   "recall:ca-82929": {
    "at": "2026-11-15T18:56+00:00",
@@ -2558,6 +2506,10 @@
    "at": "2026-12-04T08:02+00:00",
    "ref": "https://mastodon.social/@recallatlas/117726994523546596"
   },
+  "recall:eu-SR/03634/26": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117752116273605836"
+  },
   "recall:fda-H-0184-2027": {
    "at": "2026-11-10T09:11+00:00",
    "ref": "https://mastodon.social/@recallatlas/117591370786773222"
@@ -2658,6 +2610,10 @@
    "at": "2026-11-12T15:20+00:00",
    "ref": "https://mastodon.social/@recallatlas/117604146035498178"
   },
+  "recall:opss-2604-0052": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117752116093185152"
+  },
   "recall:opss-2609-0062": {
    "at": "2026-11-16T22:06+00:00",
    "ref": "https://mastodon.social/@recallatlas/117628390333361652"
@@ -2745,6 +2701,10 @@
   "recall:opss-2611-0161": {
    "at": "2026-11-27T21:22+00:00",
    "ref": "https://mastodon.social/@recallatlas/117690503611604504"
+  },
+  "recall:opss-2611-0182": {
+   "at": "2026-12-08T18:31+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117752115886377994"
   },
   "recall:opss-2611-0192": {
    "at": "2026-11-27T21:22+00:00",
@@ -2905,14 +2865,6 @@
   "recall:rasff-2026.9202": {
    "at": "2026-11-18T20:38+00:00",
    "ref": "https://mastodon.social/@recallatlas/117639368793168376"
-  },
-  "recall:rasff-2026.9832": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117579315156872604"
-  },
-  "recall:rasff-2026.9897": {
-   "at": "2026-11-08T06:05+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117579314838689978"
   },
   "recall:rasff-2026.9973": {
    "at": "2026-11-15T06:34+00:00",
