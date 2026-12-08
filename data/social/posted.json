@@ -1,9 +1,5 @@
 {
  "bluesky": {
-  "app:2026-11-07": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzpxkjbeww2h"
-  },
   "app:2026-11-08": {
    "at": "2026-11-08T13:29+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzsjfdjvgb2o"
@@ -119,10 +115,6 @@
   "recall:accc-3f63c94a-5752-4d0a-aece-78135c3c60df": {
    "at": "2026-11-13T06:50+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n26fgh5eke2n"
-  },
-  "recall:accc-41b2654f-900d-4e8b-ad8a-7188f5ba8449": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzpxkgznnr27"
   },
   "recall:accc-49cd329d-7c80-42d5-9949-d9a6f3ea5205": {
    "at": "2026-11-13T06:50+00:00",
@@ -383,6 +375,18 @@
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2il6eydta2b"
+  },
+  "recall:fda-Z-0492-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n44rb6n4k626"
+  },
+  "recall:fda-Z-0498-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n44rb4h3rt2v"
+  },
+  "recall:fda-Z-0537-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n44rb2bpfq22"
   },
   "recall:mbie-gap-scooter-seagulls-sj-sold-at-the-iconic-kids": {
    "at": "2026-12-02T02:33+00:00",
@@ -696,29 +700,9 @@
    "at": "2026-11-08T06:05+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzrqlvtiww2i"
   },
-  "recall:rasff-2026.9864": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzpxkemkd326"
-  },
-  "recall:rasff-2026.9872": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzpxkcl4pm2b"
-  },
   "recall:rasff-2026.9897": {
    "at": "2026-11-08T06:05+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzrqlrgjdy2q"
-  },
-  "recall:rasff-2026.9910": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzqv6sdaq32q"
-  },
-  "recall:rasff-2026.9912": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzqv6q6wf52b"
-  },
-  "recall:rasff-2026.9913": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3mzqv6o4cp22d"
   },
   "recall:rasff-2026.9973": {
    "at": "2026-11-15T06:34+00:00",
@@ -743,13 +727,13 @@
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5yd7fzu2b"
+  },
+  "weekly:2026-w49": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n44rbaugyb26"
   }
  },
  "facebook": {
-  "app:2026-11-07": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119807479488772"
-  },
   "app:2026-11-08": {
    "at": "2026-11-08T13:29+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122120044293488772"
@@ -865,10 +849,6 @@
   "recall:accc-3f63c94a-5752-4d0a-aece-78135c3c60df": {
    "at": "2026-11-13T06:50+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122121158271488772"
-  },
-  "recall:accc-41b2654f-900d-4e8b-ad8a-7188f5ba8449": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119807425488772"
   },
   "recall:accc-49cd329d-7c80-42d5-9949-d9a6f3ea5205": {
    "at": "2026-11-13T06:50+00:00",
@@ -1129,6 +1109,18 @@
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122085085488772"
+  },
+  "recall:fda-Z-0492-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126387499488772"
+  },
+  "recall:fda-Z-0498-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126387451488772"
+  },
+  "recall:fda-Z-0537-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126387439488772"
   },
   "recall:mbie-gap-scooter-seagulls-sj-sold-at-the-iconic-kids": {
    "at": "2026-12-02T02:33+00:00",
@@ -1442,29 +1434,9 @@
    "at": "2026-11-08T06:05+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122119965597488772"
   },
-  "recall:rasff-2026.9864": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119807371488772"
-  },
-  "recall:rasff-2026.9872": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119807335488772"
-  },
   "recall:rasff-2026.9897": {
    "at": "2026-11-08T06:05+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122119965501488772"
-  },
-  "recall:rasff-2026.9910": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119897317488772"
-  },
-  "recall:rasff-2026.9912": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119897287488772"
-  },
-  "recall:rasff-2026.9913": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122119897263488772"
   },
   "recall:rasff-2026.9973": {
    "at": "2026-11-15T06:34+00:00",
@@ -1493,13 +1465,13 @@
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122125004529488772"
+  },
+  "weekly:2026-w49": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122126387523488772"
   }
  },
  "instagram": {
-  "app:2026-11-07": {
-   "at": "2026-11-07T13:05+00:00",
-   "dry_run": true
-  },
   "app:2026-11-08": {
    "at": "2026-11-08T13:29+00:00",
    "dry_run": true
@@ -1614,10 +1586,6 @@
   },
   "recall:accc-3f63c94a-5752-4d0a-aece-78135c3c60df": {
    "at": "2026-11-13T06:50+00:00",
-   "dry_run": true
-  },
-  "recall:accc-41b2654f-900d-4e8b-ad8a-7188f5ba8449": {
-   "at": "2026-11-07T13:05+00:00",
    "dry_run": true
   },
   "recall:accc-49cd329d-7c80-42d5-9949-d9a6f3ea5205": {
@@ -1878,6 +1846,18 @@
   },
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
+   "dry_run": true
+  },
+  "recall:fda-Z-0492-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "dry_run": true
+  },
+  "recall:fda-Z-0498-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "dry_run": true
+  },
+  "recall:fda-Z-0537-2027": {
+   "at": "2026-12-08T02:07+00:00",
    "dry_run": true
   },
   "recall:mbie-gap-scooter-seagulls-sj-sold-at-the-iconic-kids": {
@@ -2192,28 +2172,8 @@
    "at": "2026-11-08T06:05+00:00",
    "dry_run": true
   },
-  "recall:rasff-2026.9864": {
-   "at": "2026-11-07T13:05+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9872": {
-   "at": "2026-11-07T13:05+00:00",
-   "dry_run": true
-  },
   "recall:rasff-2026.9897": {
    "at": "2026-11-08T06:05+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9910": {
-   "at": "2026-11-07T21:55+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9912": {
-   "at": "2026-11-07T21:55+00:00",
-   "dry_run": true
-  },
-  "recall:rasff-2026.9913": {
-   "at": "2026-11-07T21:55+00:00",
    "dry_run": true
   },
   "recall:rasff-2026.9973": {
@@ -2243,13 +2203,13 @@
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
    "dry_run": true
+  },
+  "weekly:2026-w49": {
+   "at": "2026-12-08T02:07+00:00",
+   "dry_run": true
   }
  },
  "mastodon": {
-  "app:2026-11-07": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117575301238436543"
-  },
   "app:2026-11-08": {
    "at": "2026-11-08T13:29+00:00",
    "ref": "https://mastodon.social/@recallatlas/117581060109953765"
@@ -2365,10 +2325,6 @@
   "recall:accc-3f63c94a-5752-4d0a-aece-78135c3c60df": {
    "at": "2026-11-13T06:50+00:00",
    "ref": "https://mastodon.social/@recallatlas/117607802557112409"
-  },
-  "recall:accc-41b2654f-900d-4e8b-ad8a-7188f5ba8449": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117575301085222885"
   },
   "recall:accc-49cd329d-7c80-42d5-9949-d9a6f3ea5205": {
    "at": "2026-11-13T06:50+00:00",
@@ -2629,6 +2585,18 @@
   "recall:fda-Z-0316-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://mastodon.social/@recallatlas/117630724932641538"
+  },
+  "recall:fda-Z-0492-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117748247129766777"
+  },
+  "recall:fda-Z-0498-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117748246962646260"
+  },
+  "recall:fda-Z-0537-2027": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117748246791486203"
   },
   "recall:mbie-gap-scooter-seagulls-sj-sold-at-the-iconic-kids": {
    "at": "2026-12-02T02:33+00:00",
@@ -2942,29 +2910,9 @@
    "at": "2026-11-08T06:05+00:00",
    "ref": "https://mastodon.social/@recallatlas/117579315156872604"
   },
-  "recall:rasff-2026.9864": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117575300918671791"
-  },
-  "recall:rasff-2026.9872": {
-   "at": "2026-11-07T13:05+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117575300763109229"
-  },
   "recall:rasff-2026.9897": {
    "at": "2026-11-08T06:05+00:00",
    "ref": "https://mastodon.social/@recallatlas/117579314838689978"
-  },
-  "recall:rasff-2026.9910": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117577386375634392"
-  },
-  "recall:rasff-2026.9912": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117577386218759594"
-  },
-  "recall:rasff-2026.9913": {
-   "at": "2026-11-07T21:55+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117577386059458121"
   },
   "recall:rasff-2026.9973": {
    "at": "2026-11-15T06:34+00:00",
@@ -2993,6 +2941,10 @@
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "https://mastodon.social/@recallatlas/117708609998187826"
+  },
+  "weekly:2026-w49": {
+   "at": "2026-12-08T02:07+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117748247317252434"
   }
  },
  "x": {
@@ -3010,6 +2962,10 @@
   },
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
+   "dry_run": true
+  },
+  "weekly:2026-w49": {
+   "at": "2026-12-08T02:07+00:00",
    "dry_run": true
   }
  }
