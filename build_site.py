@@ -339,7 +339,10 @@ def clean_brand(b):
     key = b.lower()
     if key in NOT_BRANDS or len(key) < 2 or len(key) > 60: return None, None
     if key in ALIAS: return crawl.slugify(ALIAS[key]), ALIAS[key]
-    return crawl.slugify(b), b
+    slug = crawl.slugify(b)
+    if slug == "recall" and "recall" not in key:
+        return None, None  # non-Latin name (Greek, Cyrillic …): slugify falls back to "recall", which merged unrelated brands on /brand/recall/
+    return slug, b
 
 
 def raw_brand(r):
@@ -1348,11 +1351,49 @@ def year_file(y, rs):
     return {"v": 2, "year": y, "count": len(out), "src": srcs, "cat": YCATS, "u": prefixes, "h": hz, "b": [[k, BRANDS[k][0]] for k in bt], "r": out}
 
 
+# ---------- search indexing ----------
+# Which pages ask Google to index them (Nov 2026, after the October drop in Search; see the project doc
+# search-recovery-plan.md). Every page is still built and linked; the others get
+# <meta name="robots" content="noindex,follow"> and are left out of the sitemaps. Don't block them in
+# robots.txt: Google has to crawl a page to see its noindex.
+RECALL_INDEX_DAYS = 365   # recall pages newer than this stay indexed
+BRAND_INDEX_MIN = 5       # brand pages with at least this many recalls stay indexed
+LIST_INDEX_YEARS = 2      # year archive pages: only the newest N years stay indexed
+NOINDEX = set()           # site paths, filled by plan_indexing()
+
+
+def seo_keep():
+    """{'recall': {6-char ids}, 'brand': {slugs}} from data/seo-keep.txt (pages with Search impressions)."""
+    keep = {"recall": set(), "brand": set()}
+    f = ROOT / "data" / "seo-keep.txt"
+    for line in (f.read_text().splitlines() if f.exists() else []):
+        kind, *vals = line.split()
+        if kind in keep: keep[kind].update(vals)
+    return keep
+
+
+def plan_indexing(specs, rows, brands, weekly_keys):
+    keep = seo_keep()
+    cut = (dt.date.fromisoformat(data["updated"][:10]) - dt.timedelta(days=RECALL_INDEX_DAYS)).isoformat()
+    NOINDEX.update(f"/recall/{r['slug']}/" for r in rows
+                   if r["date"] < cut and r["slug"].rsplit("-", 1)[-1] not in keep["recall"])
+    NOINDEX.update(f"/brand/{k}/" for k, (n, rs) in brands.items() if len(rs) < BRAND_INDEX_MIN and k not in keep["brand"])
+    NOINDEX.update(f"/weekly/{k}/" for k in weekly_keys)
+    NOINDEX.update(page_path(*s) for s in specs if s[3] and s[3] not in YEARS[:LIST_INDEX_YEARS])
+    print(f"indexing: {len(NOINDEX)} pages set to noindex")
+
+
+def indexed(urls):
+    return [(u, m) for u, m in urls if u[len(SITE):] not in NOINDEX]
+
+
 # ---------- output ----------
 BUILT = set()
 
 
 def write(path, html_text):
+    if path in NOINDEX:
+        html_text = html_text.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex,follow">', 1)
     out = OUT / path.strip("/") / "index.html" if path != "/" else OUT / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html_text)
@@ -1400,6 +1441,7 @@ def main():
                   if len(select(code, c, None, y)) >= MIN_COUNTRY_CAT]
         specs += [("all", None, t, y) for t in TOPICS if len(select("all", None, t, y)) >= MIN_COUNTRY_CAT]
     BUILT.update(page_path(*s) for s in specs)
+    plan_indexing(specs, ARCH, BRANDS, list(week_groups(ARCH, data["updated"][:10])))
     global LATEST_WEEK
     LATEST_WEEK = max(week_groups(ARCH, data["updated"][:10]), default=None)
     nav_pages = sorted(p for p in BUILT if p != "/")
@@ -1467,20 +1509,17 @@ def main():
     write("/weekly/", weekly_index(weeks, current_key, footer))
     done = [k for k in keys if k != current_key]
     (OUT / "weekly" / "feed.xml").write_text(weekly_feed(weeks, done, data["updated"]))
-    weekly_urls = [(f"{SITE}/weekly/", lastmod)] + [
-        (f"{SITE}/weekly/{k}/", min(lastmod, (week_range(k)[1] + dt.timedelta(days=1)).isoformat())) for k in keys]
     write("/privacy/", privacy_page(footer))
     page_urls.append((f"{SITE}/privacy/", PRIVACY_UPDATED))
     if APP_LIVE:
         shutil.copytree(ROOT / "assets" / "app", OUT / "assets" / "app")
         write("/app/", app_page(footer))
         page_urls.append((f"{SITE}/app/", lastmod))
-    maps = [sitemap("sitemap-pages.xml", page_urls + [(f"{SITE}/brand/", lastmod)])]
-    maps.append(sitemap("sitemap-brands.xml", [(f"{SITE}/brand/{k}/", rs[0]["date"]) for k, (n, rs) in brands.items()]))
-    maps.append(sitemap("sitemap-weekly.xml", weekly_urls))
+    maps = [sitemap("sitemap-pages.xml", indexed(page_urls + [(f"{SITE}/brand/", lastmod), (f"{SITE}/weekly/", lastmod)]))]
+    maps.append(sitemap("sitemap-brands.xml", indexed([(f"{SITE}/brand/{k}/", rs[0]["date"]) for k, (n, rs) in brands.items()])))
     for year in sorted({r["date"][:4] for r in rows}):
-        maps.append(sitemap(f"sitemap-recalls-{year}.xml",
-                            [(f"{SITE}/recall/{r['slug']}/", r["date"]) for r in rows if r["date"][:4] == year]))
+        urls = indexed([(f"{SITE}/recall/{r['slug']}/", r["date"]) for r in rows if r["date"][:4] == year])
+        if urls: maps.append(sitemap(f"sitemap-recalls-{year}.xml", urls))
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <sitemap><loc>{SITE}/{m}</loc><lastmod>{lastmod}</lastmod></sitemap>\n" for m in maps)
