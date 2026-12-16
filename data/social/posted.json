@@ -1,9 +1,5 @@
 {
  "bluesky": {
-  "app:2026-11-15": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2eowm67cf2h"
-  },
   "app:2026-11-16": {
    "at": "2026-11-16T22:06+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2hjyug2ou2b"
@@ -119,10 +115,6 @@
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n42vbcrn3w26"
-  },
-  "recall:ca-82929": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2eowfm6o52d"
   },
   "recall:ca-82975": {
    "at": "2026-11-22T19:44+00:00",
@@ -288,6 +280,18 @@
    "at": "2026-12-15T14:03+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4pmjjvllt2f"
   },
+  "recall:eu-SR/03772/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4rkyvhece2p"
+  },
+  "recall:eu-SR/03795/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4rkytelno2x"
+  },
+  "recall:eu-SR/03802/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4rkyr5ebh2a"
+  },
   "recall:fda-Z-0216-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2il6jbxd525"
@@ -339,14 +343,6 @@
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5y4slbh2w"
-  },
-  "recall:nhtsa-26V731000": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2eowjybug2n"
-  },
-  "recall:nhtsa-26V733000": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2eowhru662p"
   },
   "recall:nhtsa-26V741000": {
    "at": "2026-11-18T20:38+00:00",
@@ -650,10 +646,6 @@
   }
  },
  "facebook": {
-  "app:2026-11-15": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122121746193488772"
-  },
   "app:2026-11-16": {
    "at": "2026-11-16T22:06+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122001721488772"
@@ -773,10 +765,6 @@
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122126246379488772"
-  },
-  "recall:ca-82929": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122121746103488772"
   },
   "recall:ca-82975": {
    "at": "2026-11-22T19:44+00:00",
@@ -950,6 +938,18 @@
    "at": "2026-12-15T14:03+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122127672093488772"
   },
+  "recall:eu-SR/03772/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122127810741488772"
+  },
+  "recall:eu-SR/03795/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122127810699488772"
+  },
+  "recall:eu-SR/03802/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122127810645488772"
+  },
   "recall:fda-Z-0216-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122085229488772"
@@ -1001,14 +1001,6 @@
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122125004385488772"
-  },
-  "recall:nhtsa-26V731000": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122121746163488772"
-  },
-  "recall:nhtsa-26V733000": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122121746127488772"
   },
   "recall:nhtsa-26V741000": {
    "at": "2026-11-18T20:38+00:00",
@@ -1316,10 +1308,6 @@
   }
  },
  "instagram": {
-  "app:2026-11-15": {
-   "at": "2026-11-15T18:56+00:00",
-   "dry_run": true
-  },
   "app:2026-11-16": {
    "at": "2026-11-16T22:06+00:00",
    "dry_run": true
@@ -1438,10 +1426,6 @@
   },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
-   "dry_run": true
-  },
-  "recall:ca-82929": {
-   "at": "2026-11-15T18:56+00:00",
    "dry_run": true
   },
   "recall:ca-82975": {
@@ -1616,6 +1600,18 @@
    "at": "2026-12-15T14:03+00:00",
    "dry_run": true
   },
+  "recall:eu-SR/03772/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "dry_run": true
+  },
+  "recall:eu-SR/03795/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "dry_run": true
+  },
+  "recall:eu-SR/03802/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "dry_run": true
+  },
   "recall:fda-Z-0216-2027": {
    "at": "2026-11-17T08:00+00:00",
    "dry_run": true
@@ -1666,14 +1662,6 @@
   },
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
    "at": "2026-12-01T02:07+00:00",
-   "dry_run": true
-  },
-  "recall:nhtsa-26V731000": {
-   "at": "2026-11-15T18:56+00:00",
-   "dry_run": true
-  },
-  "recall:nhtsa-26V733000": {
-   "at": "2026-11-15T18:56+00:00",
    "dry_run": true
   },
   "recall:nhtsa-26V741000": {
@@ -1982,10 +1970,6 @@
   }
  },
  "mastodon": {
-  "app:2026-11-15": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117621982357538162"
-  },
   "app:2026-11-16": {
    "at": "2026-11-16T22:06+00:00",
    "ref": "https://mastodon.social/@recallatlas/117628390987358525"
@@ -2105,10 +2089,6 @@
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
    "ref": "https://mastodon.social/@recallatlas/117744025091615036"
-  },
-  "recall:ca-82929": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117621981828691077"
   },
   "recall:ca-82975": {
    "at": "2026-11-22T19:44+00:00",
@@ -2282,6 +2262,18 @@
    "at": "2026-12-15T14:03+00:00",
    "ref": "https://mastodon.social/@recallatlas/117790697781202787"
   },
+  "recall:eu-SR/03772/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117795094328531765"
+  },
+  "recall:eu-SR/03795/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117795094179882340"
+  },
+  "recall:eu-SR/03802/26": {
+   "at": "2026-12-16T08:41+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117795093988645484"
+  },
   "recall:fda-Z-0216-2027": {
    "at": "2026-11-17T08:00+00:00",
    "ref": "https://mastodon.social/@recallatlas/117630725262440009"
@@ -2333,14 +2325,6 @@
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "https://mastodon.social/@recallatlas/117708609519409530"
-  },
-  "recall:nhtsa-26V731000": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117621982191846486"
-  },
-  "recall:nhtsa-26V733000": {
-   "at": "2026-11-15T18:56+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117621982010431902"
   },
   "recall:nhtsa-26V741000": {
    "at": "2026-11-18T20:38+00:00",
