@@ -80,6 +80,10 @@
    "at": "2026-12-16T21:12+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4suyc327y2z"
   },
+  "app:2026-12-17": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4ukjsuzaf2z"
+  },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
    "at": "2026-11-18T07:34+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2l27ij2ap2x"
@@ -288,21 +292,9 @@
    "at": "2026-12-17T05:58+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4tseji55v2z"
   },
-  "recall:fda-Z-0216-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2il6jbxd525"
-  },
-  "recall:fda-Z-0287-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2il6h5bmy2h"
-  },
   "recall:fda-Z-0313-2027": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5yb3d5q2i"
-  },
-  "recall:fda-Z-0316-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2il6eydta2b"
   },
   "recall:fda-Z-0492-2027": {
    "at": "2026-12-08T02:07+00:00",
@@ -632,6 +624,18 @@
    "at": "2026-12-15T14:03+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4pmjm4k4b2q"
   },
+  "recall:rasff-2026.11168": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4ukjqkepx26"
+  },
+  "recall:rasff-2026.11187": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4ukjofqiz2q"
+  },
+  "recall:rasff-2026.11191": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4ukjm37o726"
+  },
   "recall:rasff-2026.9202": {
    "at": "2026-11-18T20:38+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n2mfz2whlw2f"
@@ -737,6 +741,10 @@
   "app:2026-12-16": {
    "at": "2026-12-16T21:12+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122127891945488772"
+  },
+  "app:2026-12-17": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122127991281488772"
   },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
    "at": "2026-11-18T07:34+00:00",
@@ -954,21 +962,9 @@
    "at": "2026-12-17T05:58+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122127943119488772"
   },
-  "recall:fda-Z-0216-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122122085229488772"
-  },
-  "recall:fda-Z-0287-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122122085181488772"
-  },
   "recall:fda-Z-0313-2027": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122125004439488772"
-  },
-  "recall:fda-Z-0316-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122122085085488772"
   },
   "recall:fda-Z-0492-2027": {
    "at": "2026-12-08T02:07+00:00",
@@ -1302,6 +1298,18 @@
    "at": "2026-12-15T14:03+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122127672207488772"
   },
+  "recall:rasff-2026.11168": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122127991239488772"
+  },
+  "recall:rasff-2026.11187": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122127991209488772"
+  },
+  "recall:rasff-2026.11191": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122127991173488772"
+  },
   "recall:rasff-2026.9202": {
    "at": "2026-11-18T20:38+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122122403277488772"
@@ -1406,6 +1414,10 @@
   },
   "app:2026-12-16": {
    "at": "2026-12-16T21:12+00:00",
+   "dry_run": true
+  },
+  "app:2026-12-17": {
+   "at": "2026-12-17T13:10+00:00",
    "dry_run": true
   },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
@@ -1624,20 +1636,8 @@
    "at": "2026-12-17T05:58+00:00",
    "dry_run": true
   },
-  "recall:fda-Z-0216-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "dry_run": true
-  },
-  "recall:fda-Z-0287-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "dry_run": true
-  },
   "recall:fda-Z-0313-2027": {
    "at": "2026-12-01T02:07+00:00",
-   "dry_run": true
-  },
-  "recall:fda-Z-0316-2027": {
-   "at": "2026-11-17T08:00+00:00",
    "dry_run": true
   },
   "recall:fda-Z-0492-2027": {
@@ -1972,6 +1972,18 @@
    "at": "2026-12-15T14:03+00:00",
    "dry_run": true
   },
+  "recall:rasff-2026.11168": {
+   "at": "2026-12-17T13:10+00:00",
+   "dry_run": true
+  },
+  "recall:rasff-2026.11187": {
+   "at": "2026-12-17T13:10+00:00",
+   "dry_run": true
+  },
+  "recall:rasff-2026.11191": {
+   "at": "2026-12-17T13:10+00:00",
+   "dry_run": true
+  },
   "recall:rasff-2026.9202": {
    "at": "2026-11-18T20:38+00:00",
    "dry_run": true
@@ -2077,6 +2089,10 @@
   "app:2026-12-16": {
    "at": "2026-12-16T21:12+00:00",
    "ref": "https://mastodon.social/@recallatlas/117798048659986802"
+  },
+  "app:2026-12-17": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117801816702212598"
   },
   "recall:accc-39f8440c-d511-46d8-b87c-f03d5a21985d": {
    "at": "2026-11-18T07:34+00:00",
@@ -2294,21 +2310,9 @@
    "at": "2026-12-17T05:58+00:00",
    "ref": "https://mastodon.social/@recallatlas/117800116078548848"
   },
-  "recall:fda-Z-0216-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117630725262440009"
-  },
-  "recall:fda-Z-0287-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117630725096538606"
-  },
   "recall:fda-Z-0313-2027": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "https://mastodon.social/@recallatlas/117708609835680657"
-  },
-  "recall:fda-Z-0316-2027": {
-   "at": "2026-11-17T08:00+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117630724932641538"
   },
   "recall:fda-Z-0492-2027": {
    "at": "2026-12-08T02:07+00:00",
@@ -2641,6 +2645,18 @@
   "recall:rasff-2026.11118": {
    "at": "2026-12-15T14:03+00:00",
    "ref": "https://mastodon.social/@recallatlas/117790697963853452"
+  },
+  "recall:rasff-2026.11168": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117801816549510600"
+  },
+  "recall:rasff-2026.11187": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117801816396774450"
+  },
+  "recall:rasff-2026.11191": {
+   "at": "2026-12-17T13:10+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117801816221437422"
   },
   "recall:rasff-2026.9202": {
    "at": "2026-11-18T20:38+00:00",
