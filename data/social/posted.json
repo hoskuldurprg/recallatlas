@@ -296,6 +296,18 @@
    "at": "2026-12-17T05:58+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n4tseji55v2z"
   },
+  "recall:eu-SR/03834/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n53arppm6g2v"
+  },
+  "recall:eu-SR/03837/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n53arnohl42x"
+  },
+  "recall:eu-SR/03840/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n53arlhljq26"
+  },
   "recall:eu-SR/03842/26": {
    "at": "2026-12-19T21:24+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n52gzddx7c2z"
@@ -997,6 +1009,18 @@
   "recall:eu-SR/03813/26": {
    "at": "2026-12-17T05:58+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122127943119488772"
+  },
+  "recall:eu-SR/03834/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122128506489488772"
+  },
+  "recall:eu-SR/03837/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122128506453488772"
+  },
+  "recall:eu-SR/03840/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122128505991488772"
   },
   "recall:eu-SR/03842/26": {
    "at": "2026-12-19T21:24+00:00",
@@ -1704,6 +1728,18 @@
    "at": "2026-12-17T05:58+00:00",
    "dry_run": true
   },
+  "recall:eu-SR/03834/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "dry_run": true
+  },
+  "recall:eu-SR/03837/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "dry_run": true
+  },
+  "recall:eu-SR/03840/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "dry_run": true
+  },
   "recall:eu-SR/03842/26": {
    "at": "2026-12-19T21:24+00:00",
    "dry_run": true
@@ -2409,6 +2445,18 @@
   "recall:eu-SR/03813/26": {
    "at": "2026-12-17T05:58+00:00",
    "ref": "https://mastodon.social/@recallatlas/117800116078548848"
+  },
+  "recall:eu-SR/03834/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117816892828660237"
+  },
+  "recall:eu-SR/03837/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117816892664684921"
+  },
+  "recall:eu-SR/03840/26": {
+   "at": "2026-12-20T05:05+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117816892497410675"
   },
   "recall:eu-SR/03842/26": {
    "at": "2026-12-19T21:24+00:00",
