@@ -84,13 +84,9 @@
    "at": "2026-12-24T14:00+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n5gakvoxx32b"
   },
-  "recall:accc-5d8c0a6b-ac8b-4231-82e8-f3b826e5abfb": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n34r3zzymt2s"
-  },
-  "recall:accc-e15087ee-931a-41fa-9b05-09afd53d5f77": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n34r3xpqqw24"
+  "app:2026-12-25": {
+   "at": "2026-12-25T13:49+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n5iqfvcp2y2i"
   },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
@@ -391,10 +387,6 @@
   "recall:mbie-gap-x-disney-cars-sleep-set-sold-at-the-iconic-kids": {
    "at": "2026-12-02T02:33+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3npwlszv32v"
-  },
-  "recall:mbie-hisense-501l-and-702l-chest-freezers-sold-at-various-retailers": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n34r3vdhe42e"
   },
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
    "at": "2026-12-01T02:07+00:00",
@@ -756,6 +748,10 @@
    "at": "2026-12-24T23:03+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n5h6wa3gfe2i"
   },
+  "recall:rasff-2026.11594": {
+   "at": "2026-12-25T13:49+00:00",
+   "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n5iqft4iuv2z"
+  },
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "at://did:plc:yjt3amfejmhrza3vgg7jk5dd/app.bsky.feed.post/3n3l5yd7fzu2b"
@@ -862,13 +858,9 @@
    "at": "2026-12-24T14:00+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122129335611488772"
   },
-  "recall:accc-5d8c0a6b-ac8b-4231-82e8-f3b826e5abfb": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122123809659488772"
-  },
-  "recall:accc-e15087ee-931a-41fa-9b05-09afd53d5f77": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122123809623488772"
+  "app:2026-12-25": {
+   "at": "2026-12-25T13:49+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122129514963488772"
   },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
@@ -1177,10 +1169,6 @@
   "recall:mbie-gap-x-disney-cars-sleep-set-sold-at-the-iconic-kids": {
    "at": "2026-12-02T02:33+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122125217943488772"
-  },
-  "recall:mbie-hisense-501l-and-702l-chest-freezers-sold-at-various-retailers": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "https://www.facebook.com/1402368802952535_122123809539488772"
   },
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
    "at": "2026-12-01T02:07+00:00",
@@ -1546,6 +1534,10 @@
    "at": "2026-12-24T23:03+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122129414727488772"
   },
+  "recall:rasff-2026.11594": {
+   "at": "2026-12-25T13:49+00:00",
+   "ref": "https://www.facebook.com/1402368802952535_122129514927488772"
+  },
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
    "ref": "https://www.facebook.com/1402368802952535_122125004529488772"
@@ -1652,12 +1644,8 @@
    "at": "2026-12-24T14:00+00:00",
    "dry_run": true
   },
-  "recall:accc-5d8c0a6b-ac8b-4231-82e8-f3b826e5abfb": {
-   "at": "2026-11-25T08:39+00:00",
-   "dry_run": true
-  },
-  "recall:accc-e15087ee-931a-41fa-9b05-09afd53d5f77": {
-   "at": "2026-11-25T08:39+00:00",
+  "app:2026-12-25": {
+   "at": "2026-12-25T13:49+00:00",
    "dry_run": true
   },
   "recall:ca-82764": {
@@ -1966,10 +1954,6 @@
   },
   "recall:mbie-gap-x-disney-cars-sleep-set-sold-at-the-iconic-kids": {
    "at": "2026-12-02T02:33+00:00",
-   "dry_run": true
-  },
-  "recall:mbie-hisense-501l-and-702l-chest-freezers-sold-at-various-retailers": {
-   "at": "2026-11-25T08:39+00:00",
    "dry_run": true
   },
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
@@ -2336,6 +2320,10 @@
    "at": "2026-12-24T23:03+00:00",
    "dry_run": true
   },
+  "recall:rasff-2026.11594": {
+   "at": "2026-12-25T13:49+00:00",
+   "dry_run": true
+  },
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
    "dry_run": true
@@ -2442,13 +2430,9 @@
    "at": "2026-12-24T14:00+00:00",
    "ref": "https://mastodon.social/@recallatlas/117841647813984233"
   },
-  "recall:accc-5d8c0a6b-ac8b-4231-82e8-f3b826e5abfb": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117676178035165554"
-  },
-  "recall:accc-e15087ee-931a-41fa-9b05-09afd53d5f77": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117676177880280608"
+  "app:2026-12-25": {
+   "at": "2026-12-25T13:49+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117847265953042725"
   },
   "recall:ca-82764": {
    "at": "2026-12-07T08:13+00:00",
@@ -2757,10 +2741,6 @@
   "recall:mbie-gap-x-disney-cars-sleep-set-sold-at-the-iconic-kids": {
    "at": "2026-12-02T02:33+00:00",
    "ref": "https://mastodon.social/@recallatlas/117714376328411111"
-  },
-  "recall:mbie-hisense-501l-and-702l-chest-freezers-sold-at-various-retailers": {
-   "at": "2026-11-25T08:39+00:00",
-   "ref": "https://mastodon.social/@recallatlas/117676177722999333"
   },
   "recall:mbie-m-n-g-childrens-nightwear-various-styles-sold-at-the-iconic": {
    "at": "2026-12-01T02:07+00:00",
@@ -3125,6 +3105,10 @@
   "recall:rasff-2026.11577": {
    "at": "2026-12-24T23:03+00:00",
    "ref": "https://mastodon.social/@recallatlas/117843783584965564"
+  },
+  "recall:rasff-2026.11594": {
+   "at": "2026-12-25T13:49+00:00",
+   "ref": "https://mastodon.social/@recallatlas/117847265801103449"
   },
   "weekly:2026-w48": {
    "at": "2026-12-01T02:07+00:00",
